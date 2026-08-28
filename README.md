@@ -23,7 +23,7 @@ For example with lazy.nvim:
       -- segments = {
       --   { text = { builtin.foldfunc }, click = 'v:lua.ScFa' },
       --   {
-      --     sign = { namespace = { 'diagnostic/signs' }, maxwidth = 2, auto = true },
+      --     sign = { namespace = { 'diagnostic.signs' }, maxwidth = 2, auto = true },
       --     click = 'v:lua.ScSa'
       --   },
       --   { text = { builtin.lnumfunc }, click = 'v:lua.ScLa', },
@@ -82,7 +82,7 @@ local cfg = {
     DapBreakpointRejected   = builtin.toggle_breakpoint,
     DapBreakpoint           = builtin.toggle_breakpoint,
     DapBreakpointCondition  = builtin.toggle_breakpoint,
-    ['diagnostic/signs']    = builtin.diagnostic_click,
+    ['diagnostic.signs']    = builtin.diagnostic_click,
     gitsigns                = builtin.gitsigns_click,
   },
 }
@@ -245,8 +245,8 @@ Below follows a list of builtin click actions.
 |FoldClose/Other|Right||Delete fold|
 |FoldClose/Other|Right|<kbd>clickmod</kbd>|Delete fold recursively|
 |Fold*|Middle||Create fold in range(click twice)|
-|diagnostic/signs|Left||Open diagnostic float|
-|diagnostic/signs|Middle||Select available code action|
+|diagnostic.signs|Left||Open diagnostic float|
+|diagnostic.signs|Middle||Select available code action|
 |gitsigns|Left||Preview hunk|
 |gitsigns|Middle||Reset hunk|
 |gitsigns|Right||Stage hunk|
